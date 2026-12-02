@@ -7,7 +7,7 @@ Backend REST API for an event and ticket booking platform. Organisers publish ev
 | Item | Link |
 |---|---|
 | Live deployment | https://nodeexpressbackendapplication.vercel.app |
-| GitHub repository | `<GITHUB_REPO_URL>` |
+| GitHub repository | https://github.com/BlenSami/Node-Express-Backend-Application.git |
 | Technical interview video | `<VIDEO_LINK>` |
 
 ## Features
@@ -77,17 +77,10 @@ Backend REST API for an event and ticket booking platform. Organisers publish ev
 
 ### Steps
 
-1. Clone the repository and install dependencies.
 
-   ```bash
-   git clone <GITHUB_REPO_URL>
-   cd <REPO_FOLDER>
-   npm install
-   ```
+1. Create a `.env` file in the project root using the values shown under Environment Variables.
 
-2. Create a `.env` file in the project root using the values shown under Environment Variables.
-
-3. Start the development server.
+2. Start the development server.
 
    ```bash
    npm run dev
@@ -574,11 +567,13 @@ Errors: `400` invalid id or past event | `401` | `403` another user's booking | 
 - Live URL: https://nodeexpressbackendapplication.vercel.app
 - Backend: Vercel (`vercel.json` routes all requests to `dist/server.js`)
 - Build command: `npm run build`
-- Database: `<NEON / SUPABASE / AIVEN>`
+- Database: `<NEON>`
 - Environment variables (`DATABASE_URL`, `JWT_SECRET`, `PORT`) are configured in the Vercel project settings
 
 ## Technical Interview Video
 
-Link: `<VIDEO_LINK>`
+Link: Q1: https://drive.google.com/file/d/1XlV35kVkowf2SeXzCeqZ4WV9JybLpdqX/view?usp=sharing
 
-Questions answered: `<QUESTION_1>` and `<QUESTION_2>`
+      Q2:https://drive.google.com/file/d/1PlAcOm4yx3ZUTMmZ5b5cCQ9jAAhENN6H/view?usp=sharing
+
+Questions answered: `<QUESTION_1>` and `<QUESTION_3>`
