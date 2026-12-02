@@ -138,7 +138,10 @@ const cancelBooking = async (req: Request, res: Response) => {
       data: cancelled,
     });
   } catch (error: any) {
-    return res.status(500).json({ success: false, message: error?.message });
+    return res.status(500).json({
+      success: false,
+      message: "Internal server error",
+    });
   }
 };
 export const bookingController = {
