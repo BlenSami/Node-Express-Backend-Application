@@ -574,6 +574,6 @@ Errors: `400` invalid id or past event | `401` | `403` another user's booking | 
 
 Link: Q1: https://drive.google.com/file/d/1XlV35kVkowf2SeXzCeqZ4WV9JybLpdqX/view?usp=sharing
 
-      Q2:https://drive.google.com/file/d/1PlAcOm4yx3ZUTMmZ5b5cCQ9jAAhENN6H/view?usp=sharing
+  Q3:https://drive.google.com/file/d/1PlAcOm4yx3ZUTMmZ5b5cCQ9jAAhENN6H/view?usp=sharing
 
 Questions answered: `<QUESTION_1>` and `<QUESTION_3>`
